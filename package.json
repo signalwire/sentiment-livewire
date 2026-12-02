@@ -13,7 +13,7 @@
   "dependencies": {
     "@google-cloud/language": "^4.2.2",
     "@google-cloud/speech": "^3.6.0",
-    "@signalwire/node": "^2.3.4",
+    "@signalwire/node": "^2.6.0",
     "base-64": "^1.0.0",
     "dotenv": "^8.2.0",
     "ejs": "^3.1.6",
